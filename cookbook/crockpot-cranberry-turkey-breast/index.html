@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crockpot Cranberry Turkey Breast — step by step</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --crumb:   #FBF1EE;   /* cranberry-cream page background */
+    --crumb-2: #F5E3DC;   /* secondary surface */
+    --accent:  #B33A3A;   /* cranberry red */
+    --accent-d:#8C2B2B;
+    --second:  #5F7A3D;   /* herb green */
+    --second-d:#48602C;
+    --warn:    #C0405B;
+    --warn-d:  #9C2F46;
+    --ink:     #3A2622;
+    --ink-soft:#6E544E;
+    --line:    #E5CFC7;
+    --maxw: 820px;
+    --shadow: 0 1px 2px rgba(58,38,34,.06), 0 14px 34px -18px rgba(58,38,34,.32);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:
+      radial-gradient(120% 80% at 85% -10%, color-mix(in srgb, var(--accent) 14%, white) 0%, transparent 50%),
+      var(--crumb);
+    color:var(--ink);
+    font-family:"Hanken Grotesk", system-ui, -apple-system, sans-serif;
+    font-size:17px; line-height:1.62; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 22px}
+  h1,h2,h3{font-family:"Fraunces", Georgia, serif; font-weight:900; line-height:1.06; letter-spacing:-.01em}
+  a{color:var(--second-d)}
+
+  .eyebrow{font-weight:700; text-transform:uppercase; letter-spacing:.22em; font-size:.74rem; color:var(--accent-d)}
+
+  .hero{padding:52px 0 26px; text-align:center}
+  .hero h1{font-size:clamp(2.1rem,5.6vw,3.3rem); margin:.1em 0 .14em}
+  .hero h1 .it{font-style:italic;font-weight:500;color:var(--second-d)}
+  .hero p.lede{font-size:1.1rem; color:var(--ink-soft); max-width:50ch; margin:6px auto 0}
+  .pill-row{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:22px}
+  .pill{display:inline-flex; align-items:center; gap:8px; background:#FFF6F1; border:1px solid var(--line); border-radius:999px; padding:8px 15px; font-size:.86rem; font-weight:600; color:var(--ink-soft); box-shadow:var(--shadow)}
+  .pill b{color:var(--ink)}
+
+  .phonecard{background:#FFF6F1; border:1px solid var(--line); border-radius:18px;
+    box-shadow:var(--shadow); padding:24px; text-align:center; margin-top:18px}
+  .phonecard img{width:min(320px,80vw); border-radius:28px; box-shadow:0 18px 40px -18px rgba(58,38,34,.45)}
+  .phonecard p{font-size:.9rem; color:var(--ink-soft); margin:10px 0 0}
+
+  section{padding:26px 0}
+  .num-eyebrow{display:flex; align-items:center; gap:12px; margin:0 0 16px}
+  .num-eyebrow .n{
+    width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;
+    font-family:"Fraunces",serif;font-weight:900;font-size:1.15rem;color:#fff;
+    background:var(--second); box-shadow:0 8px 16px -8px color-mix(in srgb, var(--second-d) 70%, transparent);
+  }
+  .num-eyebrow h2{font-size:clamp(1.5rem,3.4vw,2.1rem); margin:0}
+  .panel{background:#FFF6F1; border:1px solid var(--line); border-radius:18px; box-shadow:var(--shadow); padding:24px}
+
+  .about{
+    background:linear-gradient(180deg,var(--crumb-2),#FFF9F4);
+    border:1px solid var(--line); border-left:5px solid var(--accent);
+    border-radius:16px; box-shadow:var(--shadow); padding:22px 24px; margin-top:8px;
+  }
+  .about h2{font-size:1.35rem; margin:0 0 6px}
+  .about ul{margin:12px 0 0; padding:0; list-style:none; display:grid; gap:10px}
+  .about li{position:relative; padding-left:26px; font-size:.97rem}
+  .about li::before{content:"🦃"; position:absolute; left:0; top:0; font-size:.9rem}
+  .about b{color:var(--accent-d)}
+
+  .lab{display:inline-block; font-weight:800; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; padding:2px 9px; border-radius:6px; margin-right:8px; vertical-align:2px}
+  .lab.do{background:var(--second); color:#fff}
+  .lab.note{background:var(--crumb-2); color:var(--accent-d); border:1px solid var(--line)}
+  .lab.warn{background:var(--warn); color:#fff}
+  .lab.see{background:#EEF2E4; color:var(--ink); border:1px solid #D6DFC6}
+
+  .two{display:grid; gap:18px}
+  @media(min-width:620px){.two{grid-template-columns:1fr 1fr}}
+  .card{background:#FFF9F3; border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); padding:20px 22px}
+  .card h3{font-size:1.18rem; margin:0 0 4px}
+  .card .sub{font-size:.84rem; color:var(--ink-soft); margin:0 0 14px}
+  ul.list{list-style:none; margin:0; padding:0}
+  ul.list li{display:flex; justify-content:space-between; gap:14px; padding:8px 0; border-bottom:1px dashed var(--line)}
+  ul.list li:last-child{border-bottom:0}
+  ul.list .amt{font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--accent-d); text-align:right}
+  ul.list .amt .gram{display:block; font-weight:800; font-size:1rem; color:var(--second-d)}
+  .weightnote{background:#EEF2E4; border:1px solid #D6DFC6; border-radius:10px; padding:11px 13px; font-size:.9rem; color:var(--ink-soft); margin:0 0 14px}
+  .weightnote b{color:var(--second-d)}
+  .variant{background:var(--crumb-2); border:1px dashed var(--accent); border-radius:10px; padding:12px 14px; font-size:.9rem; margin-top:14px}
+  .variant b{color:var(--accent-d)}
+  ul.tools{list-style:none;margin:0;padding:0}
+  ul.tools li{padding:7px 0 7px 26px; position:relative; border-bottom:1px dashed var(--line)}
+  ul.tools li:last-child{border-bottom:0}
+  ul.tools li::before{content:"✓"; position:absolute; left:0; top:7px; color:var(--second-d); font-weight:800}
+
+  ol.steps{list-style:none; counter-reset:s; margin:0; padding:0; display:grid; gap:16px}
+  ol.steps > li{
+    counter-increment:s; position:relative; padding:18px 20px 18px 64px;
+    background:#FFF9F3; border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow);
+  }
+  ol.steps > li::before{
+    content:counter(s); position:absolute; left:16px; top:16px;
+    width:34px;height:34px;border-radius:50%; display:grid; place-items:center;
+    font-family:"Fraunces",serif; font-weight:900; font-size:1rem; color:#fff;
+    background:var(--accent); box-shadow:0 5px 12px -5px color-mix(in srgb, var(--accent-d) 80%, transparent);
+  }
+  ol.steps > li h4{margin:0 0 6px; font-family:"Hanken Grotesk",sans-serif; font-weight:800; font-size:1.04rem}
+  ol.steps > li p{margin:0 0 8px}
+  ol.steps > li p:last-child{margin-bottom:0}
+  .expect{font-size:.92rem; color:var(--ink-soft); background:#F3F7EC; border:1px solid #D9E7C9; border-radius:9px; padding:9px 12px; margin-top:8px}
+  .expect b{color:var(--second-d)}
+  .stop{font-size:.93rem; background:linear-gradient(90deg,rgba(192,64,91,.09),transparent 70%); border-left:4px solid var(--warn); border-radius:8px; padding:9px 12px; margin-top:8px}
+  .stop b{color:var(--warn-d)}
+  .flag{font-size:.93rem; background:linear-gradient(90deg,rgba(179,58,58,.16),transparent 75%); border-left:4px solid var(--accent); border-radius:8px; padding:9px 12px; margin-top:8px}
+  .flag b{color:var(--accent-d)}
+
+  code{background:var(--crumb-2); border:1px solid var(--line); border-radius:6px; padding:1px 7px; font-size:.92em; font-weight:600}
+  b.key{color:var(--ink)}
+
+  .settings{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+  .chip{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 13px;font-size:.86rem;font-weight:600}
+  .chip b{color:var(--second-d)}
+
+  .fix{display:grid;gap:12px}
+  @media(min-width:620px){.fix{grid-template-columns:1fr 1fr}}
+  .fix .it{background:var(--crumb-2);border:1px solid var(--line);border-radius:12px;padding:15px}
+  .fix .it h4{margin:0 0 5px;font-family:"Fraunces",serif;font-size:1.05rem}
+  .fix .it p{margin:0;font-size:.93rem;color:var(--ink-soft)}
+
+  footer{padding:34px 0 56px;color:var(--ink-soft);font-size:.85rem}
+  footer .rule{height:1px;background:var(--line);margin-bottom:20px}
+  footer b{color:var(--ink)}
+  :focus-visible{outline:3px solid var(--accent); outline-offset:3px; border-radius:6px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Allrecipes · the viral TikTok crockpot turkey</span>
+    <h1>Crockpot Cranberry Turkey Breast <span class="it">no oven, no basting</span></h1>
+    <p class="lede">A 3-lb turkey breast slow-cooked with cranberry sauce, onion soup mix, and apple cider, then sliced thin and served with a gravy made from the pot juices. Serves 6.</p>
+    <div class="pill-row">
+      <span class="pill">🦃 <span>One <b>3-lb breast</b> · serves 6</span></span>
+      <span class="pill">⏱ <span><b>2½–3 hr</b> on High · <b>5–6 hr</b> on Low</span></span>
+      <span class="pill">🫐 <span>Cranberry <b>gravy from the pot juices</b></span></span>
+      <span class="pill">📱 <span>Prep about <b>10 minutes</b></span></span>
+    </div>
+    <div class="phonecard">
+      <a href="card.png"><img src="card.png" alt="Phone recipe card: Crockpot Cranberry Turkey Breast"></a>
+      <p>📱 For your phone — tap to open the full-size card, then save it to Photos.</p>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="about">
+      <h2>Why this version works</h2>
+      <ul>
+        <li><b>Keep the netting on.</b> It holds the boneless roast together through hours of cooking. Snip it off after, with kitchen shears, once the turkey rests.</li>
+        <li><b>Don't throw out the gravy packet.</b> Butterball tapes one inside the wrap. It becomes the base of the gravy, together with the pot juices.</li>
+        <li><b>Pour the cider around the turkey, not over it.</b> Liquid on top rinses the dry seasoning off. Liquid on the side steams the roast without washing it.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="num-eyebrow"><span class="n">1</span><h2>What you need</h2></div>
+    <div class="two">
+      <div class="card">
+        <h3>Ingredients</h3>
+        <p class="sub">For one 3-lb (1.4 kg) breast, serves 6. Grams lead; volume in the small line.</p>
+        <p class="weightnote"><b>Weigh if you can.</b> Set the bowl on the scale, tare between ingredients, go by grams.</p>
+        <ul class="list">
+          <li><span>Boneless turkey breast, netting on</span><span class="amt"><span class="gram">1.4 kg</span>3 lb (Butterball)</span></li>
+          <li><span>Onion soup mix</span><span class="amt"><span class="gram">28 g</span>one 1-oz packet</span></li>
+          <li><span>Whole-berry cranberry sauce</span><span class="amt"><span class="gram">320 g</span>1 cup · one can</span></li>
+          <li><span>Apple cider</span><span class="amt"><span class="gram">120 g</span>½ cup</span></li>
+          <li><span>Kosher salt</span><span class="amt"><span class="gram">—</span>1½ tsp · too small to weigh</span></li>
+          <li><span>Black pepper</span><span class="amt"><span class="gram">—</span>½ tsp</span></li>
+          <li><span>Garlic powder</span><span class="amt"><span class="gram">—</span>½ tsp</span></li>
+          <li><span>Onion powder</span><span class="amt"><span class="gram">—</span>½ tsp</span></li>
+          <li><span>Poultry seasoning</span><span class="amt"><span class="gram">—</span>1½ tsp</span></li>
+          <li><span>Gravy packet (from the turkey bag)</span><span class="amt"><span class="gram">—</span>reserve it</span></li>
+          <li><span>Cornstarch — for gravy</span><span class="amt"><span class="gram">8 g</span>1 Tbsp</span></li>
+          <li><span>Cold water — for gravy</span><span class="amt"><span class="gram">45 g</span>3 Tbsp</span></li>
+        </ul>
+        <div class="variant"><b>No cider?</b> The original video uses ½ cup apple cider + orange juice. Any ½ cup of apple juice or even plain water works; the cranberry and soup mix carry the flavor.</div>
+      </div>
+      <div class="card">
+        <h3>Equipment</h3>
+        <ul class="tools">
+          <li>Slow cooker, 4 qt or bigger</li>
+          <li>Kitchen shears (for the netting)</li>
+          <li>Fine-mesh strainer</li>
+          <li>Small saucepan</li>
+          <li>Instant-read thermometer</li>
+          <li>Whisk</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="num-eyebrow"><span class="n">2</span><h2>Set up the turkey</h2></div>
+    <ol class="steps">
+      <li>
+        <h4>Unwrap and save the gravy packet</h4>
+        <p>Take the turkey out of its packaging. Remove the <b class="key">gravy packet</b> and set it on the counter — you'll stir it into the gravy later. Leave the <b class="key">netting on</b> the roast.</p>
+        <p class="flag"><b>Watch for:</b> the netting is elastic and easy to miss. If the roast goes in bare, it can spread and cook unevenly.</p>
+      </li>
+      <li>
+        <h4>Season all over</h4>
+        <p>Rub the breast with <code>1½ tsp kosher salt</code>, <code>½ tsp black pepper</code>, <code>½ tsp garlic powder</code>, <code>½ tsp onion powder</code>, and <code>1½ tsp poultry seasoning</code>. Get the ends too.</p>
+        <p class="expect"><b>What to expect:</b> the seasoning sticks to the damp surface without oil. No oil needed; the skin-on-style fat renders into the pot.</p>
+      </li>
+      <li>
+        <h4>Load the slow cooker</h4>
+        <p>Set the seasoned breast in the crock. Sprinkle the <code>28 g onion soup mix</code> over the top, dollop the <code>320 g cranberry sauce</code> on after it, then pour the <code>120 g apple cider</code> <b class="key">around the sides</b>, not over the turkey.</p>
+        <p class="expect"><b>What to expect:</b> the cranberry sauce sits as a thick cap and melts down over the first hour.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="num-eyebrow"><span class="n">3</span><h2>Cook and rest</h2></div>
+    <ol class="steps">
+      <li>
+        <h4>Cook low and slow — or high if dinner's close</h4>
+        <p>Cover and cook on <b class="key">High for 2½–3 hours</b> or <b class="key">Low for 5–6 hours</b>.</p>
+        <p class="flag"><b>Watch for:</b> start checking with a thermometer at the early end of the range. The turkey is done at <b class="key">74°C (165°F) internal</b>, in the thickest part. Past that it dries out fast.</p>
+      </li>
+      <li>
+        <h4>Rest and de-net</h4>
+        <p>Lift the turkey onto a cutting board. Snip the netting off with kitchen shears and let it rest while you make the gravy — about <b class="key">10 minutes</b>.</p>
+        <p class="expect"><b>What to expect:</b> juices pool on the board as it rests. That's moisture staying in the meat; don't skip the wait.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="num-eyebrow"><span class="n">4</span><h2>Gravy from the pot</h2></div>
+    <ol class="steps">
+      <li>
+        <h4>Strain the juices</h4>
+        <p>Pour the liquid from the slow cooker through a strainer into a small saucepan. Add the reserved gravy packet, break it up, and bring the whole thing to a <b class="key">simmer</b>.</p>
+      </li>
+      <li>
+        <h4>Thicken it</h4>
+        <p>Whisk <code>8 g cornstarch</code> into <code>45 g cold water</code> in a small bowl until no lumps remain, then stir the slurry into the simmering juices. Simmer <b class="key">2–3 minutes</b>, whisking, until the gravy coats a spoon.</p>
+        <p class="stop"><b>If it's thin:</b> mix a second half-slurry (½ Tbsp cornstarch + 1 Tbsp cold water) and simmer 2 more minutes. Never dump dry cornstarch straight into hot liquid — it clumps.</p>
+      </li>
+      <li>
+        <h4>Slice and serve</h4>
+        <p>Cut the rested turkey into <b class="key">thin slices</b> and serve with the cranberry gravy spooned over.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="num-eyebrow"><span class="n">5</span><h2>Settings and chips</h2></div>
+    <div class="panel">
+      <div class="settings">
+        <span class="chip">Slow cooker · <b>High 2½–3 hr</b></span>
+        <span class="chip">Slow cooker · <b>Low 5–6 hr</b></span>
+        <span class="chip">Internal done temp · <b>74°C / 165°F</b></span>
+        <span class="chip">Rest · <b>~10 min</b></span>
+        <span class="chip">Gravy simmer · <b>2–3 min</b></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="num-eyebrow"><span class="n" style="background:var(--warn)">?</span><h2>If something went wrong</h2></div>
+    <div class="fix">
+      <div class="it"><h4>Turkey came out chalky</h4><p>It cooked past 74°C. Next run: check the thermometer at the early end of the window and pull it the moment it reads done. Carryover heat keeps it safe while it rests.</p></div>
+      <div class="it"><h4>Seasoning washed off / bland crust</h4><p>The cider went over the top instead of around the sides. Pour liquid beside the roast and keep the dry rub dry.</p></div>
+      <div class="it"><h4>Gravy is lumpy</h4><p>Dry cornstarch hit hot liquid. Always whisk it into cold water first, then pour the smooth slurry in while whisking.</p></div>
+      <div class="it"><h4>Gravy is thin</h4><p>Needs more starch. Second half-slurry, 2 more minutes of simmer. It also thickens as it cools on the plate.</p></div>
+      <div class="it"><h4>Fell apart when slicing</h4><p>Netting came off before cooking, or it rested too short. Netting on for the whole cook; rest the full 10 minutes before the knife.</p></div>
+      <div class="it"><h4>Too salty</h4><p>Next run: use a low-sodium onion soup mix and skip the added kosher salt. The packet plus the gravy packet carry plenty.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="rule"></div>
+    <p style="max-width:74ch"><b>Source:</b> Allrecipes' viral <a href="https://www.tiktok.com/@allrecipes/video/7699105239533702413">Butterball Crockpot Turkey</a> (TikTok, Oct 2026), after @allyssainthekitchen. Ingredient list and directions verified against <a href="https://www.allrecipes.com/easy-delicious-crockpot-turkey-breast-recipe-11845289">Allrecipes' published version</a>; weights converted for the kitchen scale. The video's cook used fresh rosemary and cider-only liquid — both optional.</p>
+  </div>
+</footer>
+
+</body>
+</html>
