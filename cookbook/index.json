@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-26T19:48:39Z",
-  "commit": "7a479ef",
-  "count": 10,
+  "generated": "2026-11-26T20:15:58Z",
+  "commit": "6484f7f",
+  "count": 11,
   "recipes": [
     {
       "slug": "crockpot-cranberry-turkey-breast",
@@ -12,6 +12,18 @@
       "bytes": {
         "cookbook/crockpot-cranberry-turkey-breast/card.png": 415913,
         "cookbook/crockpot-cranberry-turkey-breast/index.html": 18569
+      },
+      "added": "2026-11-26"
+    },
+    {
+      "slug": "green-bean-casserole",
+      "name": "Green Bean Casserole",
+      "dir": "cookbook/green-bean-casserole",
+      "page": "cookbook/green-bean-casserole/index.html",
+      "card": "cookbook/green-bean-casserole/card.png",
+      "bytes": {
+        "cookbook/green-bean-casserole/card.png": 329548,
+        "cookbook/green-bean-casserole/index.html": 15544
       },
       "added": "2026-11-26"
     },
