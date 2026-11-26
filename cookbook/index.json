@@ -1,8 +1,20 @@
 {
-  "generated": "2026-11-04T22:49:25Z",
-  "commit": "514e561",
-  "count": 9,
+  "generated": "2026-11-26T19:48:39Z",
+  "commit": "7a479ef",
+  "count": 10,
   "recipes": [
+    {
+      "slug": "crockpot-cranberry-turkey-breast",
+      "name": "Crockpot Cranberry Turkey Breast no oven, no basting",
+      "dir": "cookbook/crockpot-cranberry-turkey-breast",
+      "page": "cookbook/crockpot-cranberry-turkey-breast/index.html",
+      "card": "cookbook/crockpot-cranberry-turkey-breast/card.png",
+      "bytes": {
+        "cookbook/crockpot-cranberry-turkey-breast/card.png": 415913,
+        "cookbook/crockpot-cranberry-turkey-breast/index.html": 18569
+      },
+      "added": "2026-11-26"
+    },
     {
       "slug": "chef-moes-pie",
       "name": "Chef Moe's Pie with beans",
