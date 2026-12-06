@@ -1,8 +1,20 @@
 {
-  "generated": "2026-11-26T20:15:58Z",
-  "commit": "6484f7f",
-  "count": 11,
+  "generated": "2026-12-06T18:33:07Z",
+  "commit": "dcb823c",
+  "count": 12,
   "recipes": [
+    {
+      "slug": "biscuits-gravy-pot-pie",
+      "name": "Biscuits & Gravy Pot Pie",
+      "dir": "cookbook/biscuits-gravy-pot-pie",
+      "page": "cookbook/biscuits-gravy-pot-pie/index.html",
+      "card": "cookbook/biscuits-gravy-pot-pie/card.png",
+      "bytes": {
+        "cookbook/biscuits-gravy-pot-pie/card.png": 397012,
+        "cookbook/biscuits-gravy-pot-pie/index.html": 15698
+      },
+      "added": "2026-12-06"
+    },
     {
       "slug": "crockpot-cranberry-turkey-breast",
       "name": "Crockpot Cranberry Turkey Breast no oven, no basting",
