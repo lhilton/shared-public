@@ -1,8 +1,20 @@
 {
-  "generated": "2026-12-06T18:33:07Z",
-  "commit": "dcb823c",
-  "count": 12,
+  "generated": "2026-12-13T14:37:50Z",
+  "commit": "263d8da",
+  "count": 13,
   "recipes": [
+    {
+      "slug": "crockpot-savory-turkey-breast",
+      "name": "Savory Crockpot Turkey Breast \u00d72 roasts",
+      "dir": "cookbook/crockpot-savory-turkey-breast",
+      "page": "cookbook/crockpot-savory-turkey-breast/index.html",
+      "card": "cookbook/crockpot-savory-turkey-breast/card.png",
+      "bytes": {
+        "cookbook/crockpot-savory-turkey-breast/card.png": 394609,
+        "cookbook/crockpot-savory-turkey-breast/index.html": 20780
+      },
+      "added": "2026-12-13"
+    },
     {
       "slug": "biscuits-gravy-pot-pie",
       "name": "Biscuits & Gravy Pot Pie",
