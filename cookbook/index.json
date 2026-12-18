@@ -1,8 +1,20 @@
 {
-  "generated": "2026-12-13T14:37:50Z",
-  "commit": "263d8da",
-  "count": 13,
+  "generated": "2026-12-18T20:14:11Z",
+  "commit": "2b25df1",
+  "count": 14,
   "recipes": [
+    {
+      "slug": "honey-garlic-crockpot-chicken",
+      "name": "Honey Garlic Crockpot Chicken",
+      "dir": "cookbook/honey-garlic-crockpot-chicken",
+      "page": "cookbook/honey-garlic-crockpot-chicken/index.html",
+      "card": "cookbook/honey-garlic-crockpot-chicken/card.png",
+      "bytes": {
+        "cookbook/honey-garlic-crockpot-chicken/card.png": 247774,
+        "cookbook/honey-garlic-crockpot-chicken/index.html": 13221
+      },
+      "added": "2026-12-18"
+    },
     {
       "slug": "crockpot-savory-turkey-breast",
       "name": "Savory Crockpot Turkey Breast \u00d72 roasts",
