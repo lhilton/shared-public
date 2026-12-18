@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honey Garlic Crockpot Chicken</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Hanken+Grotesk:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --amber:#b34700; --amber-deep:#7a3000; --honey:#e8a020; --cream:#faf7f2;
+    --card:#f1e9dd; --ink:#1c1a17; --muted:#6b6259; --line:#e5dccb;
+    --do-bg:#e3efdd; --do-tx:#3d6628; --note-bg:#f0e6d2; --note-tx:#7a5b1f;
+    --warn-bg:#f8ddd3; --warn-tx:#a13a1c;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--cream); color:var(--ink); font-family:'Hanken Grotesk',sans-serif; line-height:1.6; }
+  .wrap { max-width:900px; margin:0 auto; padding:0 24px; }
+  h1,h2 { font-family:'Fraunces',serif; font-weight:900; }
+
+  .hero { padding:72px 0 40px; }
+  .eyebrow { color:var(--amber); font-weight:800; text-transform:uppercase; letter-spacing:3px; font-size:14px; }
+  .hero h1 { font-size:clamp(40px,7vw,64px); line-height:1.05; margin:14px 0 16px; }
+  .lede { font-size:20px; color:var(--muted); max-width:640px; }
+  .pills { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; }
+  .pill { background:var(--card); border-radius:999px; padding:8px 18px; font-size:14px; font-weight:700; color:var(--amber-deep); }
+
+  .phonecard { text-align:center; padding:16px 0 8px; }
+  .phonecard img { width:min(420px,80vw); max-width:100%; border-radius:28px; box-shadow:0 20px 50px rgba(60,40,10,.18); }
+  .phonecard p { font-size:13px; color:var(--muted); margin-top:10px; }
+
+  section { padding:36px 0; border-top:1px solid var(--line); }
+  section h2 { font-size:clamp(26px,4vw,34px); margin-bottom:18px; }
+  section p { margin-bottom:14px; }
+
+  .diff { background:var(--note-bg); border-radius:18px; padding:24px 26px; }
+  .diff ul { list-style:none; }
+  .diff li { padding:8px 0 8px 26px; position:relative; }
+  .diff li::before { content:"→"; position:absolute; left:0; color:var(--amber); font-weight:800; }
+
+  .two { display:grid; grid-template-columns:1.4fr 1fr; gap:24px; }
+  @media(max-width:700px){ .two { grid-template-columns:1fr; } }
+  .card { background:var(--card); border-radius:18px; padding:26px; }
+  .card h3 { font-size:15px; text-transform:uppercase; letter-spacing:2px; color:var(--amber); margin-bottom:14px; }
+
+  ul.list { list-style:none; }
+  ul.list li { padding:9px 0; border-bottom:1px dashed var(--line); display:flex; justify-content:space-between; gap:14px; align-items:baseline; }
+  ul.list li:last-child { border-bottom:none; }
+  ul.list .name { font-weight:600; }
+  ul.list .name small { display:block; font-weight:400; color:var(--muted); font-size:13px; }
+  ul.list .amt { font-weight:800; color:var(--amber); white-space:nowrap; }
+  ul.list .amt small { color:var(--muted); font-weight:600; font-size:13px; }
+
+  .steps li { margin:0 0 22px 0; list-style:none; display:flex; gap:16px; }
+  .steps .n { flex:0 0 34px; height:34px; border-radius:50%; background:var(--amber); color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:16px; }
+  .steps b { color:var(--amber-deep); }
+  .chip { display:inline-block; background:#fbd9b8; color:#7a3c00; font-weight:700; padding:1px 12px; border-radius:8px; white-space:nowrap; font-size:15px; }
+  .steps .t { flex:1; }
+
+  .co { border-radius:14px; padding:16px 20px; margin:10px 0 22px 50px; font-size:16px; }
+  @media(max-width:700px){ .co { margin-left:0; } }
+  .co b:first-child { text-transform:uppercase; font-size:12px; letter-spacing:2px; display:block; margin-bottom:4px; }
+  .co.do { background:var(--do-bg); color:var(--do-tx); }
+  .co.do b:first-child { color:var(--do-tx); }
+  .co.note { background:var(--note-bg); color:var(--note-tx); }
+  .co.note b:first-child { color:var(--note-tx); }
+  .co.warn { background:var(--warn-bg); color:var(--warn-tx); }
+  .co.warn b:first-child { color:var(--warn-tx); }
+
+  .fix { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media(max-width:600px){ .fix { grid-template-columns:1fr; } }
+  .fix .card h3 { color:var(--amber); }
+  .fix .card p { font-size:15px; margin:0; }
+
+  .big { background:var(--ink); color:var(--cream); border-radius:18px; padding:28px 30px; margin-top:10px; }
+  .big .k { color:var(--honey); font-size:12px; text-transform:uppercase; letter-spacing:3px; font-weight:800; margin-bottom:8px; }
+  .big .v { font-size:22px; font-weight:800; line-height:1.4; }
+
+  .foot { padding:30px 0 60px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  .foot a { color:var(--amber); font-weight:600; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Crockpot &middot; Serves 4 &middot; Adapted</div>
+    <h1>Honey Garlic Crockpot Chicken</h1>
+    <p class="lede">Fork-tender chicken in a sweet-savory glaze of soy, ketchup, honey, garlic, and basil. It cooks itself, the sauce needs no thickening, and it pours beautifully over mashed potatoes or stuffing. Adapted from Marvick Drew's YouTube short and scaled to 1.5 lb of chicken.</p>
+    <div class="pills">
+      <span class="pill">15 min prep</span>
+      <span class="pill">HIGH 3-4 hrs</span>
+      <span class="pill">LOW 6-8 hrs</span>
+      <span class="pill">No added salt</span>
+    </div>
+  </header>
+
+  <div class="phonecard">
+    <a href="card.png"><img src="card.png" alt="Phone recipe card for Honey Garlic Crockpot Chicken"></a>
+    <p>📱 Tap the card for the full-size phone version</p>
+  </div>
+
+  <section>
+    <h2>What's different from the short</h2>
+    <div class="diff">
+      <ul>
+        <li>Scaled from 8 chicken breasts (about 4 lb) down to your <b>1.5 lb</b>. Everything in the sauce scales by the chicken, so the glaze-to-meat ratio stays right.</li>
+        <li>The short's title says thighs but its narration says breasts. This version is written for <b>chicken breasts</b>, which is what you have. Breasts cook fine here; thighs would need about an hour less on high.</li>
+        <li>Garlic drops from 4-6 cloves to <b>2</b> so the glaze doesn't overpower a smaller batch.</li>
+        <li>Still no added salt anywhere. The soy sauce carries the seasoning on its own.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="two">
+      <div class="card">
+        <h3>What you need</h3>
+        <ul class="list">
+          <li><span class="name">Chicken breast, boneless skinless <small>thawed, never frozen straight into the pot</small></span><span class="amt">680 g <small>1.5 lb</small></span></li>
+          <li><span class="name">Soy sauce <small>regular, not low sodium, unless that's what you have</small></span><span class="amt">96 g <small>6 tbsp</small></span></li>
+          <li><span class="name">Ketchup</span><span class="amt">102 g <small>6&frac12; tbsp</small></span></li>
+          <li><span class="name">Honey <small>liquids show grams and volume: weigh first, then eyeball the spoon</small></span><span class="amt">63 g <small>3 tbsp</small></span></li>
+          <li><span class="name">Garlic <small>minced</small></span><span class="amt">2 cloves</span></li>
+          <li><span class="name">Dried basil <small>too small to weigh precisely</small></span><span class="amt">&frac23; tsp</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Equipment</h3>
+        <ul class="list">
+          <li><span class="name">Slow cooker</span><span class="amt">4-6 qt</span></li>
+          <li><span class="name">Mixing bowl</span><span class="amt">any</span></li>
+          <li><span class="name">Kitchen scale <small>set the bowl on it, tare between ingredients</small></span><span class="amt">1</span></li>
+          <li><span class="name">Instant-read thermometer</span><span class="amt">optional</span></li>
+        </ul>
+        <p style="font-size:14px;color:var(--muted);margin-top:12px;">Fork-tender beats thermometer-tender here: if a fork slides in with no fight, it's done, regardless of what the clock says.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Steps</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><span class="t"><b>Whisk the sauce.</b> Soy sauce, ketchup, honey, minced garlic, and basil in a bowl until it's one uniform dark-red liquid with no honey pooling at the bottom.</span></li>
+      <li><span class="n">2</span><span class="t"><b>Load the pot.</b> Chicken in a single layer, sauce poured over, each piece turned once so all surfaces get coated.</span></li>
+      <li><span class="n">3</span><span class="t"><b>Cook.</b> <span class="chip">HIGH 3-4 hrs</span> or <span class="chip">LOW 6-8 hrs</span>. No peeking for the first two hours; every lid-lift costs you 15 minutes of heat.
+        <div class="co do"><b>Expect</b> the sauce will look thin and watery around the chicken for most of the cook. That's the chicken releasing its own juice into the glaze. It tightens into a proper sauce by the end.</div></span>
+      </li>
+      <li><span class="n">4</span><span class="t"><b>Check doneness.</b> Pierce the thickest piece with a fork. No resistance and the juices run clear, it's done. Shred it in the pot or serve whole.
+        <div class="co warn"><b>Warn</b> if the chicken isn't fork-tender at the top of the time range, give it another 45-60 minutes rather than pulling it early. Undercooked crockpot breast is rubbery and there's no fixing it after the fact.</div></span>
+      </li>
+      <li><span class="n">5</span><span class="t"><b>Serve.</b> Spoon the pot sauce over the plated chicken. Keep the rest of the sauce in the pot on WARM; it's the gravy for whatever's underneath.</span></li>
+    </ol>
+    <div class="big">
+      <div class="k">The one number to remember</div>
+      <div class="v">165&deg;F inside the thickest piece, and zero added salt. The soy sauce is the whole salt budget.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What about the vegetables?</h2>
+    <p>Cook them on the side. Your green beans and corn go glazy and dull if they sit in this sauce for four hours: honey and soy stain everything, and slow-cooked green beans go olive-drab and limp. The short itself serves nothing but chicken and sauce, and that's the honest pairing.</p>
+    <p>The five-minute version: while the chicken rests, steam the green beans in the microwave (3 minutes, splash of water, covered) and warm the corn with a knob of butter and a pinch of salt. Or stir the leftover sauce into the beans after cooking; it makes a decent glaze on contact without hours of stewing.</p>
+    <div class="co note"><b>Note</b> the one veg that CAN ride in the pot from the start is sliced onion. If you want the onion softened into the sauce, lay a sliced onion under the chicken and skip it as a side. Carrots and celery get lost under all this sweetness.</div>
+  </section>
+
+  <section>
+    <h2>Pairing it with potatoes or stuffing</h2>
+    <p>Both work, for the same reason: this sauce is a pour-over glaze, and both starches are built to catch it.</p>
+    <div class="two">
+      <div class="card">
+        <h3>Instant mashed potatoes</h3>
+        <p>The sauce behaves like a honey-garlic gravy. Make the potatoes slightly loose (a touch more liquid than the box says) so they absorb instead of resist. Sauce goes on heavy, beans and corn alongside.</p>
+      </div>
+      <div class="card">
+        <h3>Box stuffing</h3>
+        <p>Prepare it drier than the box says. The glaze and the stuffing meet on the fork instead of on the plate, which keeps the stuffing from going soggy under its own moisture.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Troubleshooting</h2>
+    <div class="fix">
+      <div class="card"><h3>Sauce too thin at the end</h3><p>Pop the lid off for the last 30 minutes on HIGH. Evaporation tightens it without any cornstarch.</p></div>
+      <div class="card"><h3>Sauce too salty</h3><p>That's extra soy sauce or salt added somewhere. Balance it with another squeeze of honey and a splash of water.</p></div>
+      <div class="card"><h3>Chicken rubbery</h3><p>It overcooked or the pot was too big for the batch. Keep the fill at half to three-quarters full and check early next time.</p></div>
+      <div class="card"><h3>Chicken watery</h3><p>Frozen chicken weeps a lot of water. Thaw fully in the fridge first and drain the bag juice before it goes in.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Storage</h2>
+    <p>Airtight in the fridge for 3-4 days, chicken and sauce together. Reheats like a glaze in the microwave, 90 seconds per serving. Freezes fine for up to 3 months; thaw overnight in the fridge.</p>
+  </section>
+
+  <footer class="foot">
+    <p>Adapted from Marvick Drew's <a href="https://youtube.com/shorts/qKSk75ubVb0">Honey Garlic Crock Pot Chicken Thighs</a> (YouTube short, 2025), scaled from 8 breasts to 1.5 lb for Lee's kitchen. Grams computed programmatically at a 0.374 scale factor; honey converted at 21 g per tablespoon.</p>
+  </footer>
+</div>
+
+</body>
+</html>
